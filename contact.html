@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Roastery | Contact Us</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">☕ Aura<span>Roastery</span></a>
+            <button class="menu-toggle" aria-label="Toggle Menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="">Home</a></li>
+                <li><a href="menu.html" class="">Menu</a></li>
+                <li><a href="reservation.html" class="">Reservation</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container">
+            <div class="section-title">
+                <h2>Contact & Location</h2>
+                <p>Have a question, feedback, or event inquiry? We would love to hear from you.</p>
+            </div>
+
+            <div class="grid-2" style="align-items: start;">
+                <div class="feature-box" style="text-align: left;">
+                    <h3 style="margin-bottom: 1.5rem; color: #2C211C;">Get in Touch</h3>
+                    <p style="margin-bottom: 1rem;"><strong>📍 Address:</strong><br>Al-Remal Street, Near Al-Aqsa University, Gaza</p>
+                    <p style="margin-bottom: 1rem;"><strong>📞 Phone:</strong><br>+970 59 123 4567</p>
+                    <p style="margin-bottom: 1rem;"><strong>✉️ Email:</strong><br>hello@auraroastery.com</p>
+                    <p style="margin-bottom: 1rem;"><strong>🕒 Opening Hours:</strong><br>Mon – Fri: 8:00 AM – 11:00 PM<br>Sat – Sun: 9:00 AM – 12:00 AM</p>
+                </div>
+
+                <div class="form-wrapper" style="margin: 0;">
+                    <div id="contactSuccess" class="success-alert">Your message has been sent! We will reply shortly.</div>
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="contactName">Your Name *</label>
+                            <input type="text" id="contactName" placeholder="Enter your name">
+                            <div class="error-msg" id="errCName">Please enter at least 3 characters.</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Your Email *</label>
+                            <input type="email" id="contactEmail" placeholder="name@example.com">
+                            <div class="error-msg" id="errCEmail">Please enter a valid email address.</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMsg">Message *</label>
+                            <textarea id="contactMsg" rows="4" placeholder="How can we help you?"></textarea>
+                            <div class="error-msg" id="errCMsg">Message must be at least 10 characters.</div>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Aura Roastery</h3>
+                <p>Artisanal coffee and modern cuisine crafted with passion. Freshly roasted beans and warm hospitality every day.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Our Menu</a>
+                <a href="reservation.html">Book a Table</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-col">
+                <h3>Opening Hours & Location</h3>
+                <p>Mon – Fri: 8:00 AM – 11:00 PM</p>
+                <p>Sat – Sun: 9:00 AM – 12:00 AM</p>
+                <p>Al-Remal Street, Gaza City</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aura Roastery | Al-Aqsa University - Web Development 1 Project</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

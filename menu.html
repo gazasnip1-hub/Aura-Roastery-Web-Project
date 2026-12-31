@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Roastery | Menu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">☕ Aura<span>Roastery</span></a>
+            <button class="menu-toggle" aria-label="Toggle Menu">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="reservation.html" class="">Reservation</a></li>
+                <li><a href="contact.html" class="">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container">
+            <div class="section-title">
+                <h2>Our Signature Menu</h2>
+                <p>Filter by category to discover our specialty coffee drinks, artisan dishes, and handmade desserts.</p>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All Items</button>
+                <button class="filter-btn" data-filter="coffee">Specialty Coffee</button>
+                <button class="filter-btn" data-filter="food">Breakfast & Mains</button>
+                <button class="filter-btn" data-filter="dessert">Bakery & Desserts</button>
+            </div>
+
+            <div class="grid-3">
+                <!-- Coffee -->
+                <article class="card menu-item" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80" alt="Caramel Macchiato">
+                    <div class="card-body">
+                        <div class="card-header">
+                            <h3 class="card-title">Caramel Macchiato</h3>
+                            <span class="price">$4.50</span>
+                        </div>
+                        <p class="card-text">Freshly pulled espresso layered with velvety steamed milk and house-made caramel drizzle.</p>
+                        <span class="tag">Coffee</span>
+                    </div>
+                </article>
+
+                <article class="card menu-item" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80" alt="Iced Spanish Latte">
+                    <div class="card-body">
+                        <div class="card-header">
+                            <h3 class="card-title">Iced Spanish Latte</h3>
+                            <span class="price">$5.00</span>
+                        </div>
+                        <p class="card-text">Double shot of dark roast espresso shaken with cold milk and sweet condensed milk over ice.</p>
+                        <span class="tag">Coffee</span>
+                    </div>
+                </article>
+
+                <article class="card menu-item" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="V60 Pour Over">
+                    <div class="card-body">
+                        <div class="card-header">
+                            <h3 class="card-title">Ethiopian V60 Pour Over</h3>
+                            <span class="price">$5.50</span>
+                        </div>
+                        <p class="card-text">Single-origin hand-brewed filter coffee featuring floral aroma and bright citrus notes.</p>
+                        <span class="tag">Coffee</span>
+                    </div>
+                </article>
+
+                <!-- Food -->
+                <article class="card menu-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80" alt="Avocado Sourdough Toast">
+                    <div class="card-body">
+                        <div class="card-header">
+                            <h3 class="card-title">Avocado Sourdough Toast</h3>
+                            <span class="price">$9.50</span>
+                        </div>
+                        <p class="card-text">Toasted country sourdough topped with smashed avocado, poached egg, and chili flakes.</p>
+                        <span class="tag">Food</span>
+                    </div>
+                </article>
+
+                <article class="card menu-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Grilled Chicken Bowl">
+                    <div class="card-body">
+                        <div class="card-header">
+                            <h3 class="card-title">Herb Chicken Salad Bowl</h3>
+                            <span class="price">$12.00</span>
+                        </div>
+                        <p class="card-text">Marinated grilled chicken breast over quinoa, roasted veggies, and lemon-tahini dressing.</p>
+                        <span class="tag">Food</span>
+                    </div>
+                </article>
+
+                <article class="card menu-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80" alt="Club Sandwich">
+                    <div class="card-body">
+                        <div class="card-header">
+                            <h3 class="card-title">Artisan Club Sandwich</h3>
+                            <span class="price">$10.50</span>
+                        </div>
+                        <p class="card-text">Triple-decker sandwich with smoked turkey, cheddar, crisp lettuce, and pesto mayo.</p>
+                        <span class="tag">Food</span>
+                    </div>
+                </article>
+
+                <!-- Dessert -->
+                <article class="card menu-item" data-category="dessert">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80" alt="Butter Croissant">
+                    <div class="card-body">
+                        <div class="card-header">
+                            <h3 class="card-title">French Butter Croissant</h3>
+                            <span class="price">$3.50</span>
+                        </div>
+                        <p class="card-text">Flaky, golden-brown pastry laminated with pure cultured butter and baked fresh hourly.</p>
+                        <span class="tag">Dessert</span>
+                    </div>
+                </article>
+
+                <article class="card menu-item" data-category="dessert">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Chocolate Cake">
+                    <div class="card-body">
+                        <div class="card-header">
+                            <h3 class="card-title">Dark Chocolate Fudge Cake</h3>
+                            <span class="price">$6.50</span>
+                        </div>
+                        <p class="card-text">Rich Belgian dark chocolate sponge layered with silky espresso-infused ganache.</p>
+                        <span class="tag">Dessert</span>
+                    </div>
+                </article>
+
+                <article class="card menu-item" data-category="dessert">
+                    <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=600&q=80" alt="Cheesecake">
+                    <div class="card-body">
+                        <div class="card-header">
+                            <h3 class="card-title">San Sebastian Cheesecake</h3>
+                            <span class="price">$7.00</span>
+                        </div>
+                        <p class="card-text">Creamy burnt Basque cheesecake served warm with a side of melted milk chocolate.</p>
+                        <span class="tag">Dessert</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>Aura Roastery</h3>
+                <p>Artisanal coffee and modern cuisine crafted with passion. Freshly roasted beans and warm hospitality every day.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="menu.html">Our Menu</a>
+                <a href="reservation.html">Book a Table</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-col">
+                <h3>Opening Hours & Location</h3>
+                <p>Mon – Fri: 8:00 AM – 11:00 PM</p>
+                <p>Sat – Sun: 9:00 AM – 12:00 AM</p>
+                <p>Al-Remal Street, Gaza City</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Aura Roastery | Al-Aqsa University - Web Development 1 Project</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
